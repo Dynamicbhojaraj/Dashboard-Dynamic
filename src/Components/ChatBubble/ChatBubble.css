@@ -1,0 +1,32 @@
+/* src/components/ChatBubble/ChatBubble.css */
+.chat-bubble {
+  max-width: 90%;
+  padding: 18px 24px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  font-size: 15px;
+  position: relative;
+}
+
+.chat-bubble.question {
+  background: #667eea;
+  color: white;
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+
+.chat-bubble.ai-response {
+  background: #f7fafc;
+  color: #2d3748;
+  align-self: flex-end;
+  margin-left: auto;
+  border: 1px solid #e2e8f0;
+  border-bottom-right-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .chat-bubble {
+    max-width: 100%;
+  }
+}

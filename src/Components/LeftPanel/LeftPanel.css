@@ -1,0 +1,20 @@
+/* src/components/LeftPanel/LeftPanel.css */
+.left-panel {
+  flex: 1;
+  padding: 30px;
+  border-right: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+@media (max-width: 1024px) {
+  .left-panel {
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+  }
+}
+
+@media (max-width: 768px) {
+  .left-panel {
+    padding: 20px;
+  }
+}

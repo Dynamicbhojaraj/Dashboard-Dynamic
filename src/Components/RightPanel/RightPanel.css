@@ -1,0 +1,86 @@
+/* src/components/RightPanel/RightPanel.css */
+.right-panel {
+  flex: 10;
+  padding: 30px;
+  background: white;
+
+}
+
+.ai-chat-section {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 25px;
+}
+
+.memory-used {
+  color: #718096;
+  font-size: 14px;
+  text-align: right;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+.memory-ref {
+  color: #667eea;
+  font-weight: 500;
+  font-family: 'Courier New', monospace;
+}
+
+@media (max-width: 768px) {
+  .right-panel {
+    padding: 20px;
+  }
+  
+  .chat-title {
+    font-size: 22px;
+  }
+}/* src/components/RightPanel/RightPanel.css */
+.right-panel {
+  flex: 0.8;
+  padding: 40px;
+  background: white;
+}
+
+.ai-chat-section {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 25px;
+}
+
+.memory-used {
+  color: #718096;
+  font-size: 14px;
+  text-align: right;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+.memory-ref {
+  color: #667eea;
+  font-weight: 500;
+  font-family: 'Courier New', monospace;
+}
+
+@media (max-width: 768px) {
+  .right-panel {
+    padding: 20px;
+  }
+  
+  .chat-title {
+    font-size: 22px;
+  }
+}

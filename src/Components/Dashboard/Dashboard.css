@@ -1,0 +1,18 @@
+/* src/components/Dashboard/Dashboard.css */
+.dashboard-container {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.dashboard-content {
+  display: flex;
+  min-height: 800px;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-content {
+    flex-direction: column;
+  }
+}
